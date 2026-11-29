@@ -1,0 +1,13 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+# CocoaPods
+Pods/
+# Models are downloaded, not committed
+Resources/Models/*.task
+# macOS
+.DS_Store
