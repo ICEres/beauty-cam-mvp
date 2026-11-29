@@ -28,12 +28,18 @@ targets:
     type: bundle.unit-test
     platform: iOS
     sources: [Tests]
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      # The test host already links MediaPipe. A second copy aborts during registration.
+      OTHER_LDFLAGS: ""
     dependencies:
       - target: BeautyCamMVP
   BeautyCamMVPUITests:
     type: bundle.ui-testing
     platform: iOS
     sources: [UITests]
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: BeautyCamMVP
 schemes:

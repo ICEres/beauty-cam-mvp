@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		005AE5675A2EA61C43248CFA /* CaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E32D2D0D707D7F0FBE4166 /* CaptureService.swift */; };
+		047061C3301E37FAE148BA24 /* VisionFaceTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7B46EB7F69E075BB660C9B /* VisionFaceTracker.swift */; };
+		18E8AE604ED1E36D41191656 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8495378DABD8ECB1DECB9D1 /* Recorder.swift */; };
+		26B51BBF02EC44C37BAC58CE /* CameraScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4A97A86A4040D771C5AB7FE /* CameraScreen.swift */; };
+		3CD53215A74885B46E4200AB /* OneEuroFilterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EE52705FA5EA0AFAC84444E /* OneEuroFilterTests.swift */; };
+		4DEC915D3E070815A5C26389 /* OneEuroFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9583E18099F9C63572B096D6 /* OneEuroFilter.swift */; };
+		5D51150C9226A00AF3A0AB29 /* PersonSegmenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950B782DAFF4E33234A2FBEA /* PersonSegmenter.swift */; };
+		6070CB60280B56F4681DC377 /* BeautyCamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84951016123C4B4398DF9027 /* BeautyCamApp.swift */; };
+		71731E06B2DBCCDA1C5D6C0E /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 35092CD10AC07BEFA6A8EAA2 /* Shaders.metal */; };
+		75CF7F29D656A6414B22BA5A /* FaceLandmarkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B4FCAA17AC93FE80B731FC7 /* FaceLandmarkProvider.swift */; };
+		7996C721EF9849A6C7154CA8 /* BeautyParams.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ACDE02B7BD4029178AA2251 /* BeautyParams.swift */; };
+		A1B0EFC1230DA3FDAF28D878 /* MediaPipeFaceTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9845E19BB70CD4229B868540 /* MediaPipeFaceTracker.swift */; };
+		A40DDE9EE73B582B862E9D87 /* RenderGraph.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE05A31914B338B860E298A5 /* RenderGraph.swift */; };
+		B132CFB958A0BFA85D8FA859 /* CameraPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAABEA7EA4110D8825DDE068 /* CameraPipeline.swift */; };
+		B676CF36BA76ED4F38D5B837 /* ThermalGovernor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B53388457F9BB9C5A36E0A6 /* ThermalGovernor.swift */; };
+		ED8BA384E2023EEEA1581E30 /* CameraScreenUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B094B1895D9F881500E51B97 /* CameraScreenUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4CA9F9B7B4758465A4FBD99F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E27D5A74A18DA29D9E67BDF4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CAFDAD1B5CE18B69EDAE68D;
+			remoteInfo = BeautyCamMVP;
+		};
+		E8DBBBC39C61825F7BF9138D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E27D5A74A18DA29D9E67BDF4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CAFDAD1B5CE18B69EDAE68D;
+			remoteInfo = BeautyCamMVP;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		30E32D2D0D707D7F0FBE4166 /* CaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureService.swift; sourceTree = "<group>"; };
+		35092CD10AC07BEFA6A8EAA2 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Shaders.metal; sourceTree = "<group>"; };
+		4D5077630CE34FBA71C97FE1 /* BeautyCamMVPUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BeautyCamMVPUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		503A2B0540D1FEDA0ABA4FB3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5ACDE02B7BD4029178AA2251 /* BeautyParams.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeautyParams.swift; sourceTree = "<group>"; };
+		6B4FCAA17AC93FE80B731FC7 /* FaceLandmarkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceLandmarkProvider.swift; sourceTree = "<group>"; };
+		76452EB5A29DDEA463DA398B /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		78635BDBC086EE0ED74DECCE /* BeautyCamMVP.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BeautyCamMVP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B53388457F9BB9C5A36E0A6 /* ThermalGovernor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThermalGovernor.swift; sourceTree = "<group>"; };
+		84951016123C4B4398DF9027 /* BeautyCamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeautyCamApp.swift; sourceTree = "<group>"; };
+		950B782DAFF4E33234A2FBEA /* PersonSegmenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonSegmenter.swift; sourceTree = "<group>"; };
+		9583E18099F9C63572B096D6 /* OneEuroFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneEuroFilter.swift; sourceTree = "<group>"; };
+		9845E19BB70CD4229B868540 /* MediaPipeFaceTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaPipeFaceTracker.swift; sourceTree = "<group>"; };
+		9ED8933F02CD33C07D68D8A4 /* BeautyCamMVPTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BeautyCamMVPTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9EE52705FA5EA0AFAC84444E /* OneEuroFilterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneEuroFilterTests.swift; sourceTree = "<group>"; };
+		B094B1895D9F881500E51B97 /* CameraScreenUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScreenUITests.swift; sourceTree = "<group>"; };
+		B4A97A86A4040D771C5AB7FE /* CameraScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScreen.swift; sourceTree = "<group>"; };
+		BAABEA7EA4110D8825DDE068 /* CameraPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPipeline.swift; sourceTree = "<group>"; };
+		E8495378DABD8ECB1DECB9D1 /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		EE05A31914B338B860E298A5 /* RenderGraph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderGraph.swift; sourceTree = "<group>"; };
+		FA7B46EB7F69E075BB660C9B /* VisionFaceTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionFaceTracker.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1879A8345841BD64243F9AA7 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				B094B1895D9F881500E51B97 /* CameraScreenUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		213017EFDA3E66C403BCC66B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D64465B9525D29F1E7C8FF5A /* App */,
+				DA79377BD0252B2D40F2B005 /* Capture */,
+				A0298D9B404FDC2AFF94E5A8 /* Face */,
+				AD72ED5447678B71497A122E /* Output */,
+				9B34A1246BE8A87CA2392AC8 /* Render */,
+				70013F6FBC05ADCBC9387848 /* Segmentation */,
+				4BC3D126EFD348A8DCA23932 /* Thermal */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4BC3D126EFD348A8DCA23932 /* Thermal */ = {
+			isa = PBXGroup;
+			children = (
+				7B53388457F9BB9C5A36E0A6 /* ThermalGovernor.swift */,
+			);
+			path = Thermal;
+			sourceTree = "<group>";
+		};
+		542DAB85113F4A1FA503401A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				9EE52705FA5EA0AFAC84444E /* OneEuroFilterTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		70013F6FBC05ADCBC9387848 /* Segmentation */ = {
+			isa = PBXGroup;
+			children = (
+				950B782DAFF4E33234A2FBEA /* PersonSegmenter.swift */,
+			);
+			path = Segmentation;
+			sourceTree = "<group>";
+		};
+		90C8ED6560B1073817228A95 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				76452EB5A29DDEA463DA398B /* .gitkeep */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9B34A1246BE8A87CA2392AC8 /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				5ACDE02B7BD4029178AA2251 /* BeautyParams.swift */,
+				EE05A31914B338B860E298A5 /* RenderGraph.swift */,
+				35092CD10AC07BEFA6A8EAA2 /* Shaders.metal */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+		A0298D9B404FDC2AFF94E5A8 /* Face */ = {
+			isa = PBXGroup;
+			children = (
+				6B4FCAA17AC93FE80B731FC7 /* FaceLandmarkProvider.swift */,
+				9845E19BB70CD4229B868540 /* MediaPipeFaceTracker.swift */,
+				9583E18099F9C63572B096D6 /* OneEuroFilter.swift */,
+				FA7B46EB7F69E075BB660C9B /* VisionFaceTracker.swift */,
+			);
+			path = Face;
+			sourceTree = "<group>";
+		};
+		AD72ED5447678B71497A122E /* Output */ = {
+			isa = PBXGroup;
+			children = (
+				E8495378DABD8ECB1DECB9D1 /* Recorder.swift */,
+			);
+			path = Output;
+			sourceTree = "<group>";
+		};
+		C26327C16B6C85209F6158B1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				90C8ED6560B1073817228A95 /* Models */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D64465B9525D29F1E7C8FF5A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				84951016123C4B4398DF9027 /* BeautyCamApp.swift */,
+				BAABEA7EA4110D8825DDE068 /* CameraPipeline.swift */,
+				B4A97A86A4040D771C5AB7FE /* CameraScreen.swift */,
+				503A2B0540D1FEDA0ABA4FB3 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D8353DD8C97B37AE64A1DB85 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				78635BDBC086EE0ED74DECCE /* BeautyCamMVP.app */,
+				9ED8933F02CD33C07D68D8A4 /* BeautyCamMVPTests.xctest */,
+				4D5077630CE34FBA71C97FE1 /* BeautyCamMVPUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DA79377BD0252B2D40F2B005 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				30E32D2D0D707D7F0FBE4166 /* CaptureService.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		F1B0C47DA00EE0077007B00F = {
+			isa = PBXGroup;
+			children = (
+				C26327C16B6C85209F6158B1 /* Resources */,
+				213017EFDA3E66C403BCC66B /* Sources */,
+				542DAB85113F4A1FA503401A /* Tests */,
+				1879A8345841BD64243F9AA7 /* UITests */,
+				D8353DD8C97B37AE64A1DB85 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0B40FB9A3DB78F559DF7A97F /* BeautyCamMVPTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 777443F042FD6C5A844EB06F /* Build configuration list for PBXNativeTarget "BeautyCamMVPTests" */;
+			buildPhases = (
+				92B271D8612A5E263575C522 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				835A7B7292DAC95DC4AD0FB2 /* PBXTargetDependency */,
+			);
+			name = BeautyCamMVPTests;
+			packageProductDependencies = (
+			);
+			productName = BeautyCamMVPTests;
+			productReference = 9ED8933F02CD33C07D68D8A4 /* BeautyCamMVPTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2290FA0F2DDF26D6601A79DE /* BeautyCamMVPUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99A5BB39DE96EDE5A72D8513 /* Build configuration list for PBXNativeTarget "BeautyCamMVPUITests" */;
+			buildPhases = (
+				6A0F12FAA4A16BA15D79F8AA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10D5C81F590FD8DDBC4092E7 /* PBXTargetDependency */,
+			);
+			name = BeautyCamMVPUITests;
+			packageProductDependencies = (
+			);
+			productName = BeautyCamMVPUITests;
+			productReference = 4D5077630CE34FBA71C97FE1 /* BeautyCamMVPUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7CAFDAD1B5CE18B69EDAE68D /* BeautyCamMVP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19D6260E796DA3E9BD75058B /* Build configuration list for PBXNativeTarget "BeautyCamMVP" */;
+			buildPhases = (
+				30A005932CDDE660BE3D7D48 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BeautyCamMVP;
+			packageProductDependencies = (
+			);
+			productName = BeautyCamMVP;
+			productReference = 78635BDBC086EE0ED74DECCE /* BeautyCamMVP.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E27D5A74A18DA29D9E67BDF4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0B40FB9A3DB78F559DF7A97F = {
+						DevelopmentTeam = "";
+					};
+					2290FA0F2DDF26D6601A79DE = {
+						DevelopmentTeam = "";
+						TestTargetID = 7CAFDAD1B5CE18B69EDAE68D;
+					};
+					7CAFDAD1B5CE18B69EDAE68D = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 8EBCEBC30897BB2F87E33A85 /* Build configuration list for PBXProject "BeautyCamMVP" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F1B0C47DA00EE0077007B00F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D8353DD8C97B37AE64A1DB85 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7CAFDAD1B5CE18B69EDAE68D /* BeautyCamMVP */,
+				0B40FB9A3DB78F559DF7A97F /* BeautyCamMVPTests */,
+				2290FA0F2DDF26D6601A79DE /* BeautyCamMVPUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30A005932CDDE660BE3D7D48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6070CB60280B56F4681DC377 /* BeautyCamApp.swift in Sources */,
+				7996C721EF9849A6C7154CA8 /* BeautyParams.swift in Sources */,
+				B132CFB958A0BFA85D8FA859 /* CameraPipeline.swift in Sources */,
+				26B51BBF02EC44C37BAC58CE /* CameraScreen.swift in Sources */,
+				005AE5675A2EA61C43248CFA /* CaptureService.swift in Sources */,
+				75CF7F29D656A6414B22BA5A /* FaceLandmarkProvider.swift in Sources */,
+				A1B0EFC1230DA3FDAF28D878 /* MediaPipeFaceTracker.swift in Sources */,
+				4DEC915D3E070815A5C26389 /* OneEuroFilter.swift in Sources */,
+				5D51150C9226A00AF3A0AB29 /* PersonSegmenter.swift in Sources */,
+				18E8AE604ED1E36D41191656 /* Recorder.swift in Sources */,
+				A40DDE9EE73B582B862E9D87 /* RenderGraph.swift in Sources */,
+				71731E06B2DBCCDA1C5D6C0E /* Shaders.metal in Sources */,
+				B676CF36BA76ED4F38D5B837 /* ThermalGovernor.swift in Sources */,
+				047061C3301E37FAE148BA24 /* VisionFaceTracker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0F12FAA4A16BA15D79F8AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED8BA384E2023EEEA1581E30 /* CameraScreenUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92B271D8612A5E263575C522 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CD53215A74885B46E4200AB /* OneEuroFilterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		10D5C81F590FD8DDBC4092E7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CAFDAD1B5CE18B69EDAE68D /* BeautyCamMVP */;
+			targetProxy = 4CA9F9B7B4758465A4FBD99F /* PBXContainerItemProxy */;
+		};
+		835A7B7292DAC95DC4AD0FB2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CAFDAD1B5CE18B69EDAE68D /* BeautyCamMVP */;
+			targetProxy = E8DBBBC39C61825F7BF9138D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		476F40C4CDEEC0F176EBC08C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeautyCamMVPTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeautyCamMVP.app/BeautyCamMVP";
+			};
+			name = Debug;
+		};
+		4B670986A740979CFADDE76E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		52F991FE7EDEFF79FB14F8C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		5B956A6DBB919D2732E808F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeautyCamMVPUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BeautyCamMVP;
+			};
+			name = Debug;
+		};
+		C5FDF03E3A75005384472CB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeautyCamMVPTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeautyCamMVP.app/BeautyCamMVP";
+			};
+			name = Release;
+		};
+		CA8F2BA8141B5C411003912E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeautyCamMVP;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8F6C47A6056E70620F49010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeautyCamMVP;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E5227E54A058C78392C0A9A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeautyCamMVPUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BeautyCamMVP;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19D6260E796DA3E9BD75058B /* Build configuration list for PBXNativeTarget "BeautyCamMVP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8F6C47A6056E70620F49010 /* Debug */,
+				CA8F2BA8141B5C411003912E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		777443F042FD6C5A844EB06F /* Build configuration list for PBXNativeTarget "BeautyCamMVPTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				476F40C4CDEEC0F176EBC08C /* Debug */,
+				C5FDF03E3A75005384472CB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8EBCEBC30897BB2F87E33A85 /* Build configuration list for PBXProject "BeautyCamMVP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52F991FE7EDEFF79FB14F8C0 /* Debug */,
+				4B670986A740979CFADDE76E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		99A5BB39DE96EDE5A72D8513 /* Build configuration list for PBXNativeTarget "BeautyCamMVPUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B956A6DBB919D2732E808F0 /* Debug */,
+				E5227E54A058C78392C0A9A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E27D5A74A18DA29D9E67BDF4 /* Project object */;
+}

@@ -3,6 +3,18 @@ build/
 DerivedData/
 *.xcodeproj/
 *.xcworkspace/
+# Xcode Cloud discovers this workspace and its shared scheme from the checkout.
+!/BeautyCamMVP.xcodeproj/
+/BeautyCamMVP.xcodeproj/*
+!/BeautyCamMVP.xcodeproj/project.pbxproj
+!/BeautyCamMVP.xcodeproj/xcshareddata/
+/BeautyCamMVP.xcodeproj/xcshareddata/*
+!/BeautyCamMVP.xcodeproj/xcshareddata/xcschemes/
+/BeautyCamMVP.xcodeproj/xcshareddata/xcschemes/*
+!/BeautyCamMVP.xcodeproj/xcshareddata/xcschemes/BeautyCamMVP.xcscheme
+!/BeautyCamMVP.xcworkspace/
+/BeautyCamMVP.xcworkspace/*
+!/BeautyCamMVP.xcworkspace/contents.xcworkspacedata
 xcuserdata/
 *.xcuserstate
 # CocoaPods
