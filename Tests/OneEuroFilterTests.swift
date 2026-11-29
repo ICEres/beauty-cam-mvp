@@ -20,7 +20,7 @@ final class OneEuroFilterTests: XCTestCase {
     }
 
     func testThermalMapping() {
-        XCTAssertEqual(ThermalGovernor.tier(for: .nominal), .full)
-        XCTAssertEqual(ThermalGovernor.tier(for: .critical), .survival)
+        XCTAssertEqual(ThermalGovernor.tier(for: ProcessInfo.ThermalState.nominal), .full)
+        XCTAssertEqual(ThermalGovernor.tier(for: ProcessInfo.ThermalState.critical), .survival)
     }
 }

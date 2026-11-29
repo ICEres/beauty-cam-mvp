@@ -4,4 +4,8 @@ use_frameworks!
 
 target 'BeautyCamMVP' do
   pod 'MediaPipeTasksVision'
+
+  target 'BeautyCamMVPTests' do
+    inherit! :search_paths
+  end
 end

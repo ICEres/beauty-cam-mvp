@@ -42,6 +42,15 @@ open BeautyCamMVP.xcworkspace
 
 MediaPipe 的 `face_landmarker.task` 模型文件不入库，按 MediaPipe 官方文档下载后放到 `Resources/Models/`。
 
+## Xcode Cloud
+
+1. 本地运行 `./ci_scripts/ci_post_clone.sh`，用 Xcode 打开 `BeautyCamMVP.xcworkspace`。在 **Signing & Capabilities** 里选择 Apple Developer 团队，并确认 App 的 Bundle ID 与 App Store Connect 中的 App 一致。如需配置团队或更改 Bundle ID，请更新 `project.yml`，重新生成工程并提交，因为 post-clone 脚本会重新生成工程。Xcode Cloud 会用 Bundle ID 关联工作流。
+2. 在 Xcode 的 **Report Navigator → Cloud → Get Started** 选择 `BeautyCamMVP`，创建工作流。按提示在 GitHub 授权 Xcode Cloud 访问 `ICEres/beauty-cam-mvp`。
+3. 在工作流中设置 **Pull Request Changes**，来源选任意分支，目标分支选 `main`。为共享的 `BeautyCamMVP` scheme 添加 iOS **Build**（模拟器）和 **Test** action。为 **Test** 选择一个 iPhone 模拟器，启用 **Required To Pass** 并选择 **Use Scheme Settings**，运行 `BeautyCamMVPTests` 和 `BeautyCamMVPUITests`。
+4. 在 GitHub PR 的 **Checks** 查看状态，在 **App Store Connect → App → Xcode Cloud** 或 Xcode 的 **Report Navigator → Cloud** 查看构建日志与测试结果。后续可在 App Store Connect 编辑工作流。
+
+仓库包含 Xcode Cloud 在运行 `ci_scripts/ci_post_clone.sh` 前用于发现 scheme 的项目和 workspace。修改目标、scheme 或源文件列表时，先运行 `xcodegen generate`，再暂存生成的 `project.pbxproj`、共享 scheme 和 App 的 `Info.plist`，最后运行 `pod install` 做本地验证。CocoaPods 会为本地和云端构建添加 Pods 引用，提交时保留仅包含 App 工程引用的 workspace。
+
 ## 质量档位
 
 | 热状态 | 档位 | 行为 |
