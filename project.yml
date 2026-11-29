@@ -30,3 +30,18 @@ targets:
     sources: [Tests]
     dependencies:
       - target: BeautyCamMVP
+  BeautyCamMVPUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: BeautyCamMVP
+schemes:
+  BeautyCamMVP:
+    build:
+      targets:
+        BeautyCamMVP: all
+    test:
+      targets:
+        - BeautyCamMVPTests
+        - BeautyCamMVPUITests
