@@ -38,6 +38,8 @@ pod install
 open BeautyCamMVP.xcworkspace
 ```
 
+测试（单元测试和模拟器里的 XCUITest 端到端测试）的命令见 [AGENTS.md](AGENTS.md)。UI 测试用 `-uiTesting` 启动 App，跳过相机采集。
+
 MediaPipe 的 `face_landmarker.task` 模型文件不入库，按 MediaPipe 官方文档下载后放到 `Resources/Models/`。
 
 ## 质量档位

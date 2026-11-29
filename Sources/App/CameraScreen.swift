@@ -11,23 +11,30 @@ struct CameraScreen: View {
                 .ignoresSafeArea()
             VStack(spacing: 8) {
                 Text(pipeline.tierLabel).font(.caption).foregroundStyle(.secondary)
-                slider("磨皮", value: $pipeline.params.smoothing)
-                slider("美白", value: $pipeline.params.whitening)
-                slider("滤镜", value: $pipeline.params.lutIntensity)
-                slider("瘦脸", value: $pipeline.params.faceSlim)
-                slider("大眼", value: $pipeline.params.eyeEnlarge)
+                slider("磨皮", id: "slider.smoothing", value: $pipeline.params.smoothing)
+                slider("美白", id: "slider.whitening", value: $pipeline.params.whitening)
+                slider("滤镜", id: "slider.lut", value: $pipeline.params.lutIntensity)
+                slider("瘦脸", id: "slider.faceSlim", value: $pipeline.params.faceSlim)
+                slider("大眼", id: "slider.eyeEnlarge", value: $pipeline.params.eyeEnlarge)
             }
             .padding()
             .background(.ultraThinMaterial)
         }
-        .task { await pipeline.start() }
+        .task {
+            // UI tests launch with -uiTesting: the simulator has no camera, so skip capture.
+            guard !Self.isUITesting else { return }
+            await pipeline.start()
+        }
         .onDisappear { pipeline.stop() }
     }
 
-    private func slider(_ title: String, value: Binding<Float>) -> some View {
+    private static let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
+
+    private func slider(_ title: String, id: String, value: Binding<Float>) -> some View {
         HStack {
             Text(title).frame(width: 44, alignment: .leading)
             Slider(value: value, in: 0...1)
+                .accessibilityIdentifier(id)
         }
     }
 }
